@@ -523,4 +523,5 @@ final class ISBNValidatorTests: XCTestCase {
             _ = isbns.normalizedISBNs
         }
     }
+    
 }
